@@ -17,7 +17,7 @@ Welcome to the TTgo T-Call ESP32 Module Project Wiki! This wiki provides detaile
 
 ## Introduction
 
-The TTgo T-Call ESP32 module is a versatile IoT development board that combines the power of the ESP32 microcontroller with the SIM800 modem, enabling cellular communication. This project offers a basic implementation of interfacing with the SIM800 modem using AT commands and provides essential functionalities such as making calls, sending SMS, and managing received messages.
+The TTgo T-Call ESP32 module is a versatile IoT development board that combines the power of the ESP32 microcontroller with the SIM800 modem, enabling cellular communication. This project offers a advance level implementation of interfacing with the SIM800 modem not only by using AT commands but with custom defined functions and provides essential functionalities such as making calls, sending SMS, and managing received messages and calls.
 
 [Learn more about the project's introduction](#introduction)
 
