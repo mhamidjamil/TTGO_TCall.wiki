@@ -110,11 +110,11 @@ Once your sketch is uploaded to the TTgo T-Call module, you can use the Serial M
 * It will saves unknown messages and ask user what to do with that message.
 * When module receive call, it will inform user about that miss call via message.
 * It can call and send message by taking command from Serial, BLE or message.
-4: **BLE Functionality:**
+4. **BLE Functionality:**
 * User can control module via BLE, both WIFI and BLE work parallel.
 * User can perform all the task which can be performed by Serial terminal as its input is forwarded to the same function which perform tasks for messages and Serial input.
 * To execute task user must send # at the end of message to execute it.
-5: **Serial Functionality:**
+5. **Serial Functionality:**
 * User can turn off/on debugging of specific part like: WIFI, BLE, Display and etc.
 * User can call or send message to any one via Serial terminal by following syntax.
 * User can perform multiple tasks manually which are time dependant.
